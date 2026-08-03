@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Golden Fork - A premium fine-dining luxury restaurant experience. Indulge in artisanal dishes crafted by our culinary experts in a sophisticated, elegant setting.">
+    <meta name="keywords" content="The Golden Fork, Fine Dining, Luxury Restaurant, Michelin Star, Gourmet Food, Reservations, Restaurant Table Booking">
+    <meta name="author" content="The Golden Fork">
+    <meta property="og:title" content="The Golden Fork | Premium Fine-Dining Restaurant">
+    <meta property="og:description" content="Indulge in an exquisite culinary journey where every meal becomes a celebration. Book your table today.">
+    <meta property="og:image" content="assets/images/hero_background.jpg">
+    <meta property="og:type" content="website">
+    
+    <title>The Golden Fork | Premium Fine-Dining Restaurant</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Boxicons for premium vector icons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Back to Top Button -->
+    <button id="backToTopBtn" aria-label="Back to top" class="back-to-top-btn">
+        <i class="bx bx-up-arrow-alt"></i>
+    </button>
+
+    <!-- Sticky Glassmorphism Header -->
+    <header class="site-header">
+        <div class="header-container">
+            <a href="#home" class="logo" aria-label="The Golden Fork Home">
+                <span class="logo-text">The Golden Fork</span>
+                <span class="logo-subtitle">FINE DINING</span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#menu" class="nav-link">Menu</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                    <li><a href="#reservations" class="nav-link">Reservations</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <a href="#reservations" class="btn btn-gold btn-header">Book a Table</a>
+                <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle Navigation">
+                    <span class="hamburger"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Navigation -->
+    <div class="mobile-nav-drawer" id="mobileNavDrawer">
+        <button class="close-drawer" id="closeDrawer" aria-label="Close menu">&times;</button>
+        <div class="drawer-logo">
+            <span class="logo-text">The Golden Fork</span>
+            <span class="logo-subtitle">FINE DINING</span>
+        </div>
+        <ul class="drawer-links">
+            <li><a href="#home" class="drawer-link">Home</a></li>
+            <li><a href="#about" class="drawer-link">About</a></li>
+            <li><a href="#menu" class="drawer-link">Menu</a></li>
+            <li><a href="#gallery" class="drawer-link">Gallery</a></li>
+            <li><a href="#testimonials" class="drawer-link">Testimonials</a></li>
+            <li><a href="#reservations" class="drawer-link">Reservations</a></li>
+            <li><a href="#contact" class="drawer-link">Contact</a></li>
+        </ul>
+        <a href="#reservations" class="btn btn-gold drawer-cta">Reserve a Table</a>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section with Background Parallax -->
+        <section id="home" class="hero-section">
+            <div class="hero-bg" style="background-image: url('assets/images/hero_background.jpg');"></div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content text-center">
+                <h2 class="hero-subtitle animate-fade-in">WELCOME TO</h2>
+                <h1 class="hero-title animate-fade-in-up">The Golden Fork</h1>
+                <p class="hero-tagline animate-fade-in-up">"Where Every Meal Becomes a Celebration."</p>
+                <div class="hero-buttons animate-fade-in-up">
+                    <a href="#reservations" class="btn btn-gold btn-lg">Reserve a Table</a>
+                    <a href="#menu" class="btn btn-outline btn-lg">View Menu</a>
+                </div>
+            </div>
+            <div class="hero-scroll-indicator">
+                <span>Scroll Down</span>
+                <i class="bx bx-down-arrow-alt animate-bounce"></i>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section section-padding bg-cream">
+            <div class="container">
+                <div class="grid grid-2-col align-center">
+                    <div class="about-image-wrapper reveal-left">
+                        <div class="about-image-card">
+                            <img src="assets/images/about_restaurant.jpg" alt="The Golden Fork Dining Room" class="about-img" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="about-text-content reveal-right">
+                        <div class="section-title-wrapper text-left">
+                            <span class="section-pre-title">Our Heritage</span>
+                            <h2 class="section-title">The Culinary Story</h2>
+                        </div>
+                        <p class="about-lead">
+                            "The Golden Fork is a fictional luxury restaurant offering handcrafted dishes inspired by global cuisines, fresh ingredients, and exceptional hospitality."
+                        </p>
+                        <p class="about-body">
+                            Our philosophy centers on elevating simple ingredients to modern gastronomic art. Every recipe is carefully developed and rigorously executed by our talented culinary team to ensure that each bite delivers complex, harmonious flavor. We look forward to welcoming you to an atmosphere of refined indulgence.
+                        </p>
+                        
+                        <!-- Animated Statistics -->
+                        <div class="stats-container grid grid-3-col">
+                            <div class="stat-item">
+                                <span class="stat-number" data-target="15">0</span><span class="stat-plus">+</span>
+                                <p class="stat-label">Years Experience</p>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number" data-target="30">0</span><span class="stat-plus">+</span>
+                                <p class="stat-label">Award Winning Dishes</p>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number" data-target="5000">0</span><span class="stat-plus">+</span>
+                                <p class="stat-label">Happy Customers</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section class="features-section section-padding bg-charcoal text-white">
+            <div class="container">
+                <div class="section-title-wrapper text-center">
+                    <span class="section-pre-title">Our Commitment</span>
+                    <h2 class="section-title">Why Choose Us</h2>
+                </div>
+                
+                <div class="grid grid-4-col">
+                    <!-- Card 1 -->
+                    <div class="feature-card reveal-up">
+                        <div class="feature-icon-wrapper">
+                            <span class="feature-emoji">🍽️</span>
+                        </div>
+                        <h3 class="feature-title">Fresh Ingredients</h3>
+                        <p class="feature-desc">We source our vegetables, meats, and organic seafood daily from local, sustainable farms and markets.</p>
+                    </div>
+                    
+                    <!-- Card 2 -->
+                    <div class="feature-card reveal-up" style="animation-delay: 0.1s;">
+                        <div class="feature-icon-wrapper">
+                            <span class="feature-emoji">👨‍🍳</span>
+                        </div>
+                        <h3 class="feature-title">Expert Chefs</h3>
+                        <p class="feature-desc">Our kitchen is led by award-winning culinary masterminds who prepare every dish with visual and flavorful precision.</p>
+                    </div>
+                    
+                    <!-- Card 3 -->
+                    <div class="feature-card reveal-up" style="animation-delay: 0.2s;">
+                        <div class="feature-icon-wrapper">
+                            <span class="feature-emoji">🚚</span>
+                        </div>
+                        <h3 class="feature-title">Fast Service</h3>
+                        <p class="feature-desc">Experience flawless pacing and meticulous attention to detail from our hospitality professionals.</p>
+                    </div>
+                    
+                    <!-- Card 4 -->
+                    <div class="feature-card reveal-up" style="animation-delay: 0.3s;">
+                        <div class="feature-icon-wrapper">
+                            <span class="feature-emoji">⭐</span>
+                        </div>
+                        <h3 class="feature-title">Premium Experience</h3>
+                        <p class="feature-desc">Step into an elegant, atmospheric setting designed for intimate evenings, business lunches, and celebrations.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Signature Menu Section -->
+        <section id="menu" class="menu-section section-padding bg-cream">
+            <div class="container">
+                <div class="section-title-wrapper text-center">
+                    <span class="section-pre-title">Gastronomic Artistry</span>
+                    <h2 class="section-title">Signature Menu</h2>
+                </div>
+                
+                <!-- Menu Category Filter Tabs -->
+                <div class="menu-filters text-center reveal-up">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="starters">Starters</button>
+                    <button class="filter-btn" data-filter="mains">Main Course</button>
+                    <button class="filter-btn" data-filter="desserts">Desserts</button>
+                    <button class="filter-btn" data-filter="drinks">Drinks</button>
+                </div>
+                
+                <!-- Menu Items Grid -->
+                <div class="menu-grid grid grid-3-col reveal-up">
+                    <!-- Starter 1: Prawns (Local Image) -->
+                    <div class="menu-item-card" data-category="starters">
+                        <div class="menu-item-img-wrapper">
+                            <img src="assets/images/dish_starter.jpg" alt="Crispy Garlic Prawns" class="menu-item-img" loading="lazy">
+                            <span class="menu-item-price">$18</span>
+                        </div>
+                        <div class="menu-item-content">
+                            <h3 class="menu-item-title">Crispy Garlic Prawns</h3>
+                            <p class="menu-item-desc">Sautéed in premium olive oil, infused with fresh garlic, red chili flakes, and organic white wine.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Starter 2: Soup (Unsplash) -->
+                    <div class="menu-item-card" data-category="starters">
+                        <div class="menu-item-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=600&q=80" alt="Truffle Mushroom Soup" class="menu-item-img" loading="lazy">
+                            <span class="menu-item-price">$14</span>
+                        </div>
+                        <div class="menu-item-content">
+                            <h3 class="menu-item-title">Truffle Mushroom Soup</h3>
+                            <p class="menu-item-desc">Velvety blend of wild forest mushrooms, drizzled with white truffle oil and fresh micro-herbs.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Starter 3: Bruschetta (Unsplash) -->
+                    <div class="menu-item-card" data-category="starters">
+                        <div class="menu-item-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1572656631137-7935297eff55?auto=format&fit=crop&w=600&q=80" alt="Mediterranean Bruschetta" class="menu-item-img" loading="lazy">
+                            <span class="menu-item-price">$12</span>
+                        </div>
+                        <div class="menu-item-content">
+                            <h3 class="menu-item-title">Mediterranean Bruschetta</h3>
+                            <p class="menu-item-desc">Toasted artisanal sourdough topped with vine-ripened heirloom tomatoes, fresh basil, and aged Modena balsamic glaze.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Main 1: Chicken (Unsplash) -->
+                    <div class="menu-item-card" data-category="mains">
+                        <div class="menu-item-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=600&q=80" alt="Grilled Herb Chicken" class="menu-item-img" loading="lazy">
+                            <span class="menu-item-price">$28</span>
+                        </div>
+                        <div class="menu-item-content">
+                            <h3 class="menu-item-title">Grilled Herb Chicken</h3>
+                            <p class="menu-item-desc">Marinated in lemon herb rub, wood-fired, and served with slow-roasted seasonal root vegetables and aromatic jus.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Main 2: Alfredo Pasta (Unsplash) -->
+                    <div class="menu-item-card" data-category="mains">
+                        <div class="menu-item-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1645112411341-6c4fd023714a?auto=format&fit=crop&w=600&q=80" alt="Creamy Alfredo Pasta" class="menu-item-img" loading="lazy">
+                            <span class="menu-item-price">$24</span>
+                        </div>
+                        <div class="menu-item-content">
+                            <h3 class="menu-item-title">Creamy Alfredo Pasta</h3>
+                            <p class="menu-item-desc">Hand-rolled fresh fettuccine tossed in a rich, velvety Parmigiano-Reggiano and cultured butter sauce.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Main 3: Paneer Royale (Unsplash) -->
+                    <div class="menu-item-card" data-category="mains">
+                        <div class="menu-item-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=600&q=80" alt="Paneer Royale" class="menu-item-img" loading="lazy">
+                            <span class="menu-item-price">$22</span>
+                        </div>
+                        <div class="menu-item-content">
+                            <h3 class="menu-item-title">Paneer Royale</h3>
+                            <p class="menu-item-desc">Delicate cottage cheese cubes simmered in a luxury, creamy tomato, butter, and cashew nut sauce with dried fenugreek leaves.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Main 4: Lamb Steak (Local Image) -->
+                    <div class="menu-item-card" data-category="mains">
+                        <div class="menu-item-img-wrapper">
+                            <img src="assets/images/dish_main.jpg" alt="Lamb Steak" class="menu-item-img" loading="lazy">
+                            <span class="menu-item-price">$36</span>
+                        </div>
+                        <div class="menu-item-content">
+                            <h3 class="menu-item-title">Lamb Steak</h3>
+                            <p class="menu-item-desc">Pan-seared premium rack cut cooked to perfection, served with hand-crushed roasted fingerling potatoes and a red wine rosemary reduction.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Dessert 1: Lava Cake (Unsplash) -->
+                    <div class="menu-item-card" data-category="desserts">
+                        <div class="menu-item-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=600&q=80" alt="Chocolate Lava Cake" class="menu-item-img" loading="lazy">
+                            <span class="menu-item-price">$12</span>
+                        </div>
+                        <div class="menu-item-content">
+                            <h3 class="menu-item-title">Chocolate Lava Cake</h3>
+                            <p class="menu-item-desc">Warm, rich chocolate cake with a molten Belgian dark chocolate core, dusted with edible gold flakes and vanilla bean gelato.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Dessert 2: Blueberry Cheesecake (Unsplash) -->
+                    <div class="menu-item-card" data-category="desserts">
+                        <div class="menu-item-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1524351199679-46cddf530c04?auto=format&fit=crop&w=600&q=80" alt="Blueberry Cheesecake" class="menu-item-img" loading="lazy">
+                            <span class="menu-item-price">$11</span>
+                        </div>
+                        <div class="menu-item-content">
+                            <h3 class="menu-item-title">Blueberry Cheesecake</h3>
+                            <p class="menu-item-desc">Classic dense New York style cheesecake on a buttery graham crust, topped with fresh, tart blueberry compote.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Dessert 3: Tiramisu (Unsplash) -->
+                    <div class="menu-item-card" data-category="desserts">
+                        <div class="menu-item-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=600&q=80" alt="Tiramisu" class="menu-item-img" loading="lazy">
+                            <span class="menu-item-price">$10</span>
+                        </div>
+                        <div class="menu-item-content">
+                            <h3 class="menu-item-title">Tiramisu</h3>
+                            <p class="menu-item-desc">Traditional Italian recipe featuring espresso-soaked ladyfingers, velvety mascarpone cream, and dark cocoa powder dusting.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Drinks 1: Mojito (Unsplash) -->
+                    <div class="menu-item-card" data-category="drinks">
+                        <div class="menu-item-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=600&q=80" alt="Fresh Mojito" class="menu-item-img" loading="lazy">
+                            <span class="menu-item-price">$9</span>
+                        </div>
+                        <div class="menu-item-content">
+                            <h3 class="menu-item-title">Fresh Mojito</h3>
+                            <p class="menu-item-desc">Freshly muddled mint leaves, lime slices, organic cane sugar syrup, and premium carbonated spring water.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Drinks 2: Mocktail (Unsplash) -->
+                    <div class="menu-item-card" data-category="drinks">
+                        <div class="menu-item-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1536935338788-846bb9981813?auto=format&fit=crop&w=600&q=80" alt="Mocktail" class="menu-item-img" loading="lazy">
+                            <span class="menu-item-price">$8</span>
+                        </div>
+                        <div class="menu-item-content">
+                            <h3 class="menu-item-title">Signature Mocktail</h3>
+                            <p class="menu-item-desc">Vibrant infusion of red passionfruit nectar, cold-brewed hibiscus tea, fresh key lime, and carbonated ginger beer.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Drinks 3: Coffee (Unsplash) -->
+                    <div class="menu-item-card" data-category="drinks">
+                        <div class="menu-item-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=600&q=80" alt="Premium Coffee" class="menu-item-img" loading="lazy">
+                            <span class="menu-item-price">$6</span>
+                        </div>
+                        <div class="menu-item-content">
+                            <h3 class="menu-item-title">Premium Coffee</h3>
+                            <p class="menu-item-desc">Artisan double espresso made from single-origin organic Arabica beans, poured over textured dairy or oat milk.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Drinks 4: Juice (Unsplash) -->
+                    <div class="menu-item-card" data-category="drinks">
+                        <div class="menu-item-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1613478223719-2ab802602423?auto=format&fit=crop&w=600&q=80" alt="Fresh Juice" class="menu-item-img" loading="lazy">
+                            <span class="menu-item-price">$7</span>
+                        </div>
+                        <div class="menu-item-content">
+                            <h3 class="menu-item-title">Cold-Pressed Juice</h3>
+                            <p class="menu-item-desc">Cold-pressed organic orange juice, green apple elixir, or custom garden vegetable blends.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="gallery-section section-padding bg-charcoal text-white">
+            <div class="container">
+                <div class="section-title-wrapper text-center">
+                    <span class="section-pre-title">Visual Indulgence</span>
+                    <h2 class="section-title">The Gallery</h2>
+                </div>
+                
+                <!-- Masonry Grid with categories -->
+                <div class="gallery-grid reveal-up">
+                    
+                    <!-- Food Item -->
+                    <div class="gallery-item" data-title="Signature Culinary Art" data-category="Food">
+                        <img src="assets/images/dish_starter.jpg" alt="Signature Garlic Prawns plating" class="gallery-img" loading="lazy">
+                        <div class="gallery-item-overlay">
+                            <span class="gallery-item-category">Food</span>
+                            <h3 class="gallery-item-title">Signature Prawns Plating</h3>
+                            <i class="bx bx-expand gallery-item-icon"></i>
+                        </div>
+                    </div>
+                    
+                    <!-- Interior Item -->
+                    <div class="gallery-item" data-title="Luxury Dining Room" data-category="Interior">
+                        <img src="assets/images/about_restaurant.jpg" alt="Luxurious Dining Room Ambience" class="gallery-img" loading="lazy">
+                        <div class="gallery-item-overlay">
+                            <span class="gallery-item-category">Interior</span>
+                            <h3 class="gallery-item-title">Luxurious Ambience</h3>
+                            <i class="bx bx-expand gallery-item-icon"></i>
+                        </div>
+                    </div>
+                    
+                    <!-- Dining Item -->
+                    <div class="gallery-item" data-title="Fine Table Setting" data-category="Dining">
+                        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=80" alt="Beautifully Set Dinner Table" class="gallery-img" loading="lazy">
+                        <div class="gallery-item-overlay">
+                            <span class="gallery-item-category">Dining</span>
+                            <h3 class="gallery-item-title">Fine Table Details</h3>
+                            <i class="bx bx-expand gallery-item-icon"></i>
+                        </div>
+                    </div>
+                    
+                    <!-- Desserts Item -->
+                    <div class="gallery-item" data-title="Decadent Lava Cake" data-category="Desserts">
+                        <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=800&q=80" alt="Molten lava cake close-up" class="gallery-img" loading="lazy">
+                        <div class="gallery-item-overlay">
+                            <span class="gallery-item-category">Desserts</span>
+                            <h3 class="gallery-item-title">Decadent Lava Cake</h3>
+                            <i class="bx bx-expand gallery-item-icon"></i>
+                        </div>
+                    </div>
+                    
+
+                    
+                    <!-- Drinks Item -->
+                    <div class="gallery-item" data-title="Signature Cocktails at the Bar" data-category="Drinks">
+                        <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=800&q=80" alt="Premium cocktail selection" class="gallery-img" loading="lazy">
+                        <div class="gallery-item-overlay">
+                            <span class="gallery-item-category">Drinks</span>
+                            <h3 class="gallery-item-title">Premium Bar Craft</h3>
+                            <i class="bx bx-expand gallery-item-icon"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lightbox Element -->
+        <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog">
+            <button class="lightbox-close" id="lightboxClose" aria-label="Close Lightbox">&times;</button>
+            <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous Image"><i class="bx bx-chevron-left"></i></button>
+            <button class="lightbox-next" id="lightboxNext" aria-label="Next Image"><i class="bx bx-chevron-right"></i></button>
+            <div class="lightbox-content">
+                <img src="" alt="" id="lightboxImg" class="lightbox-img">
+                <div class="lightbox-caption">
+                    <span class="lightbox-category" id="lightboxCategory">Food</span>
+                    <h3 class="lightbox-title" id="lightboxTitle">Signature Prawns Plating</h3>
+                </div>
+            </div>
+        </div>
+
+
+
+        <!-- Customer Reviews (Testimonials) Section -->
+        <section id="testimonials" class="testimonials-section section-padding bg-charcoal text-white">
+            <div class="container">
+                <div class="section-title-wrapper text-center">
+                    <span class="section-pre-title">Guest Stories</span>
+                    <h2 class="section-title">Customer Reviews</h2>
+                </div>
+                
+                <!-- Carousel Container -->
+                <div class="testimonial-carousel-wrapper reveal-up">
+                    <div class="testimonial-carousel" id="testimonialCarousel">
+                        <!-- Review 1 -->
+                        <div class="testimonial-slide">
+                            <div class="testimonial-card">
+                                <div class="rating">
+                                    <i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i>
+                                </div>
+                                <p class="testimonial-text">"Absolutely amazing food and wonderful ambience. The Lamb Steak was cooked to absolute perfection, and the service was exemplary."</p>
+                                <div class="testimonial-author">
+                                    <h4 class="author-name">Isabella Vance</h4>
+                                    <p class="author-designation">Verified Guest</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Review 2 -->
+                        <div class="testimonial-slide">
+                            <div class="testimonial-card">
+                                <div class="rating">
+                                    <i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i>
+                                </div>
+                                <p class="testimonial-text">"One of the finest dining experiences I've ever had. From the starters to the desserts, every single dish was a culinary revelation."</p>
+                                <div class="testimonial-author">
+                                    <h4 class="author-name">Marcus Sterling</h4>
+                                    <p class="author-designation">Food Critic</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Review 3 -->
+                        <div class="testimonial-slide">
+                            <div class="testimonial-card">
+                                <div class="rating">
+                                    <i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i>
+                                </div>
+                                <p class="testimonial-text">"The attention to detail at The Golden Fork is unmatched. The gold-dusted lava cake was sensational, and the staff was extremely professional."</p>
+                                <div class="testimonial-author">
+                                    <h4 class="author-name">Evelyn Thorne</h4>
+                                    <p class="author-designation">Gourmet Enthusiast</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Review 4 -->
+                        <div class="testimonial-slide">
+                            <div class="testimonial-card">
+                                <div class="rating">
+                                    <i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i>
+                                </div>
+                                <p class="testimonial-text">"A perfect blend of luxury and warmth. The truffle soup is a must-try. We had our anniversary celebration here, and it was unforgettable."</p>
+                                <div class="testimonial-author">
+                                    <h4 class="author-name">David K.</h4>
+                                    <p class="author-designation">Loyal Guest</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Review 5 -->
+                        <div class="testimonial-slide">
+                            <div class="testimonial-card">
+                                <div class="rating">
+                                    <i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i>
+                                </div>
+                                <p class="testimonial-text">"As a food critic, I'm hard to please, but Chef Adrian's menu blew me away. The harmony of global flavors is exceptional."</p>
+                                <div class="testimonial-author">
+                                    <h4 class="author-name">Clara Dupont</h4>
+                                    <p class="author-designation">Le Guide Editor</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Review 6 -->
+                        <div class="testimonial-slide">
+                            <div class="testimonial-card">
+                                <div class="rating">
+                                    <i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i>
+                                </div>
+                                <p class="testimonial-text">"The cocktail menu is inventive, the atmosphere is sophisticated, and the main course dishes are outstanding. A true 5-star experience."</p>
+                                <div class="testimonial-author">
+                                    <h4 class="author-name">Jonathan Ross</h4>
+                                    <p class="author-designation">Connoisseur</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Carousel Navigation Dots -->
+                    <div class="carousel-dots" id="carouselDots">
+                        <!-- Generates via JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reservations Section -->
+        <section id="reservations" class="reservations-section section-padding bg-cream">
+            <div class="container">
+                <div class="reservation-card-wrapper grid grid-2-col overflow-hidden reveal-up">
+                    <div class="reservation-info-pane">
+                        <div class="pane-bg" style="background-image: url('assets/images/about_restaurant.jpg');"></div>
+                        <div class="pane-overlay"></div>
+                        <div class="pane-content">
+                            <h3 class="pane-title">Exclusive Dining</h3>
+                            <p class="pane-desc">We recommend making table bookings at least 48 hours in advance. For parties larger than 8 guests, please reach out to us directly via telephone.</p>
+                            <div class="pane-contact-row">
+                                <i class="bx bx-phone-call"></i>
+                                <span>+91 98765 43210</span>
+                            </div>
+                            <div class="pane-contact-row">
+                                <i class="bx bx-envelope"></i>
+                                <span>reservations@thegoldenfork.com</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="reservation-form-pane">
+                        <h2 class="form-title">Reserve a Table</h2>
+                        <p class="form-subtitle">Fill in the details below to request a booking.</p>
+                        
+                        <form id="reservationForm" novalidate>
+                            <div class="form-row grid grid-2-col">
+                                <div class="form-group">
+                                    <label for="resName">Full Name *</label>
+                                    <input type="text" id="resName" name="name" required placeholder="John Doe">
+                                    <span class="error-msg">Name is required</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="resPhone">Phone Number *</label>
+                                    <input type="tel" id="resPhone" name="phone" required placeholder="+91 XXXXX XXXXX">
+                                    <span class="error-msg">Valid phone number is required</span>
+                                </div>
+                            </div>
+                            <div class="form-row grid grid-2-col">
+                                <div class="form-group">
+                                    <label for="resEmail">Email Address *</label>
+                                    <input type="email" id="resEmail" name="email" required placeholder="john@example.com">
+                                    <span class="error-msg">Valid email is required</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="resGuests">Number of Guests *</label>
+                                    <select id="resGuests" name="guests" required>
+                                        <option value="" disabled selected>Select guests</option>
+                                        <option value="1">1 Person</option>
+                                        <option value="2">2 People</option>
+                                        <option value="3">3 People</option>
+                                        <option value="4">4 People</option>
+                                        <option value="5">5 People</option>
+                                        <option value="6">6 People</option>
+                                        <option value="7">7 People</option>
+                                        <option value="8">8 People</option>
+                                        <option value="large">8+ (Contact Us)</option>
+                                    </select>
+                                    <span class="error-msg">Please choose party size</span>
+                                </div>
+                            </div>
+                            <div class="form-row grid grid-2-col">
+                                <div class="form-group">
+                                    <label for="resDate">Preferred Date *</label>
+                                    <input type="date" id="resDate" name="date" required>
+                                    <span class="error-msg">Please select a valid date</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="resTime">Preferred Time *</label>
+                                    <select id="resTime" name="time" required>
+                                        <option value="" disabled selected>Select time</option>
+                                        <option value="11:30">11:30 AM</option>
+                                        <option value="12:00">12:00 PM</option>
+                                        <option value="12:30">12:30 PM</option>
+                                        <option value="13:00">01:00 PM</option>
+                                        <option value="13:30">01:30 PM</option>
+                                        <option value="17:30">05:30 PM</option>
+                                        <option value="18:00">06:00 PM</option>
+                                        <option value="18:30">06:30 PM</option>
+                                        <option value="19:00">07:00 PM</option>
+                                        <option value="19:30">07:30 PM</option>
+                                        <option value="20:00">08:00 PM</option>
+                                        <option value="20:30">08:30 PM</option>
+                                        <option value="21:00">09:00 PM</option>
+                                        <option value="21:30">09:30 PM</option>
+                                    </select>
+                                    <span class="error-msg">Please select an available dining slot</span>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="resRequests">Special Requests</label>
+                                <textarea id="resRequests" name="requests" rows="3" placeholder="Dietary restrictions, allergies, seating preference, or special celebrations..."></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-gold btn-block">Reserve Now</button>
+                        </form>
+                        
+                        <!-- Success Modal Overlay -->
+                        <div class="reservation-success-overlay" id="reservationSuccessOverlay">
+                            <div class="success-box text-center">
+                                <div class="success-icon-badge">
+                                    <i class="bx bx-check-circle animate-pulse"></i>
+                                </div>
+                                <h3 class="success-title">Table Reserved!</h3>
+                                <p class="success-text">Thank you for choosing The Golden Fork. We have registered your reservation request. A confirmation email and text details have been dispatched to your contact coordinates.</p>
+                                <div class="success-summary" id="successSummary">
+                                    <!-- Dynamic text via JS -->
+                                </div>
+                                <button class="btn btn-gold" id="successCloseBtn">Wonderful, Thank you</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Maps Section -->
+        <section id="contact" class="contact-section section-padding bg-charcoal text-white">
+            <div class="container">
+                <div class="section-title-wrapper text-center">
+                    <span class="section-pre-title">Location & Hours</span>
+                    <h2 class="section-title">Contact Us</h2>
+                </div>
+                
+                <div class="grid grid-2-col gap-lg align-stretch">
+                    <!-- Contact details -->
+                    <div class="contact-details-pane reveal-left">
+                        <div class="contact-info-list">
+                            <!-- Row 1 -->
+                            <div class="contact-info-card">
+                                <div class="info-icon"><i class="bx bx-map-pin"></i></div>
+                                <div class="info-content">
+                                    <h4>Address</h4>
+                                    <p>125 Heritage Avenue, Downtown City</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Row 2 -->
+                            <div class="contact-info-card">
+                                <div class="info-icon"><i class="bx bx-phone"></i></div>
+                                <div class="info-content">
+                                    <h4>Phone</h4>
+                                    <p><a href="tel:+919876543210" class="hover-underline">+91 98765 43210</a></p>
+                                </div>
+                            </div>
+                            
+                            <!-- Row 3 -->
+                            <div class="contact-info-card">
+                                <div class="info-icon"><i class="bx bx-envelope"></i></div>
+                                <div class="info-content">
+                                    <h4>Email</h4>
+                                    <p><a href="mailto:hello@thegoldenfork.com" class="hover-underline">hello@thegoldenfork.com</a></p>
+                                </div>
+                            </div>
+                            
+                            <!-- Row 4 -->
+                            <div class="contact-info-card">
+                                <div class="info-icon"><i class="bx bx-time-five"></i></div>
+                                <div class="info-content">
+                                    <h4>Working Hours</h4>
+                                    <p>Mon - Sun: 11:00 AM – 11:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Chat buttons & socials -->
+                        <div class="contact-social-pane">
+                            <h4>Direct Connections</h4>
+                            <div class="chat-buttons">
+                                <a href="https://wa.me/919876543210" target="_blank" rel="noopener" class="btn btn-whatsapp">
+                                    <i class="bx bxl-whatsapp"></i> Chat on WhatsApp
+                                </a>
+                            </div>
+                            <div class="social-circle-links">
+                                <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Follow us on Instagram" class="social-circle"><i class="bx bxl-instagram"></i></a>
+                                <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Follow us on Facebook" class="social-circle"><i class="bx bxl-facebook"></i></a>
+                                <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="Subscribe on YouTube" class="social-circle"><i class="bx bxl-youtube"></i></a>
+                                <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Follow us on X" class="social-circle"><i class="bx bxl-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Embedded Google Map -->
+                    <div class="contact-map-pane reveal-right">
+                        <div class="map-iframe-container">
+                            <!-- Standard embedded Google Map pointer pointing to a high-end location -->
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3770.798670830491!2d72.82361731538356!3d18.995493987132924!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7ce871f30df93%3A0xa1ce0c6d7d566373!2sSt%20Regis%20Mumbai!5e0!3m2!1sen!2sin!4v1689304381203!5m2!1sen!2sin" 
+                                width="100%" 
+                                height="100%" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade" 
+                                title="The Golden Fork Location Map"
+                                id="googleMap">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer bg-black text-white">
+        <div class="container footer-top">
+            <div class="grid grid-4-col">
+                <!-- Column 1: Logo & About -->
+                <div class="footer-col footer-about">
+                    <span class="logo-text">The Golden Fork</span>
+                    <span class="logo-subtitle">FINE DINING</span>
+                    <p class="footer-about-text">Where culinary traditions blend seamlessly with modern techniques in a luxurious atmosphere. Experience dining like never before.</p>
+                </div>
+                
+                <!-- Column 2: Quick Links -->
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#reservations">Reservations</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Column 3: Menu Categories -->
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Menu Categories</h4>
+                    <ul class="footer-links">
+                        <li><a href="#menu">Starters</a></li>
+                        <li><a href="#menu">Main Course</a></li>
+                        <li><a href="#menu">Signature Items</a></li>
+                        <li><a href="#menu">Desserts</a></li>
+                        <li><a href="#menu">Premium Drinks</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Column 4: Newsletter -->
+                <div class="footer-col footer-newsletter">
+                    <h4 class="footer-col-title">Newsletter</h4>
+                    <p class="newsletter-text">Subscribe to our newsletter to receive updates about seasonal menus, wine pairings, and special events.</p>
+                    <form id="newsletterForm" class="newsletter-form" novalidate>
+                        <div class="input-group">
+                            <input type="email" id="newsEmail" placeholder="Your Email Address" required aria-label="Your Email Address">
+                            <button type="submit" aria-label="Subscribe"><i class="bx bx-paper-plane"></i></button>
+                        </div>
+                        <span class="news-error-msg">Please enter a valid email</span>
+                    </form>
+                    <div class="newsletter-success" id="newsletterSuccess">
+                        <i class="bx bx-check"></i> Subscribed successfully!
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container grid grid-2-col align-center">
+                <p class="copyright">&copy; 2026 The Golden Fork. All rights reserved. Built as a premium portfolio representation.</p>
+                <div class="footer-legal">
+                    <a href="#home">Privacy Policy</a>
+                    <a href="#home">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="app.js"></script>
+</body>
+</html>
